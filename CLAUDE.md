@@ -4,7 +4,7 @@ GitHub の Repositories ページにグループタブを追加する Chrome 拡
 
 ## テスト / パッケージ
 
-`package.json` は無く、テストは Node（24.x）で直接実行する:
+`package.json` は無く、テストは Node（26.x）で直接実行する:
 
 - `node test/storage.test.cjs` — 保存層の単体テスト
 - `node test/checks.cjs` — manifest / locale / i18n 整合の静的チェック

@@ -54,7 +54,7 @@ Both copy only the runtime files (`manifest.json`, `popup.*`, `src/`, `_locales/
 
 ## Development / testing
 
-There is no `package.json`; tests run directly with Node (24.x, as CI uses):
+There is no `package.json`; tests run directly with Node (26.x, as CI uses):
 
 ```sh
 node test/storage.test.cjs   # storage-layer unit tests

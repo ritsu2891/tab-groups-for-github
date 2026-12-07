@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v7.0.0
       - uses: actions/setup-node@v6.4.0
         with:
-          node-version: "24"
+          node-version: "26"
       - name: Storage unit tests
         run: node test/storage.test.cjs
       - name: Static checks (manifest / locales / i18n)
